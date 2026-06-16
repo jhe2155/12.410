@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+env/
+
+# Ignore raw observatory frames, but keep the committed sample.
+*.fit
+*.fits
+!data/sample/*.fit
